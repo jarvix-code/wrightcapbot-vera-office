@@ -1,0 +1,8 @@
+{
+  "name": "wrightcapbot-vera-office",
+  "version": "1.0.0",
+  "description": "VERA Office \u00e2\u20ac\u201d B\u00c3\u00bcro-Assistenz",
+  "type": "extension",
+  "min_version": "1.0.0",
+  "repository": "https://github.com/jarvix-code/wrightcapbot-vera-office"
+}
